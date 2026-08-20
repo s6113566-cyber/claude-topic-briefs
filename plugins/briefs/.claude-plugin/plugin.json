@@ -1,0 +1,11 @@
+{
+  "name": "briefs",
+  "description": "Catchup + handoff skills: a fresh session picks up one topic by reading only that topic's BRIEF file; at the end of a session, decisions get distilled back without bloat.",
+  "version": "1.0.0",
+  "author": {
+    "name": "s6113566-cyber"
+  },
+  "repository": "https://github.com/s6113566-cyber/claude-topic-briefs",
+  "license": "MIT",
+  "keywords": ["context", "handoff", "brief", "multi-topic", "session"]
+}

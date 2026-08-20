@@ -1,0 +1,14 @@
+{
+  "name": "diao-skills",
+  "owner": {
+    "name": "s6113566-cyber"
+  },
+  "plugins": [
+    {
+      "name": "briefs",
+      "source": "./plugins/briefs",
+      "description": "Topic-brief handoff system: /catchup picks up one topic from its BRIEF, /handoff distills the session back (≤100 lines, no secrets). 多主題工作區的 AI 交接系統。",
+      "version": "1.0.0"
+    }
+  ]
+}
